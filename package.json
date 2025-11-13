@@ -1,0 +1,12 @@
+{
+  "name": "maalmi-landing-page-source",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "devDependencies": {
+    "html-minifier": "^4.0.0",
+    "terser": "^5.16.0",
+    "clean-css-cli": "^5.6.2"
+  }
+}

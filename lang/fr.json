@@ -1,0 +1,82 @@
+{
+  "navbar": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "how-it-works": "Comment fonctionne maalmi",
+    "contact": "Contact"
+  },
+  "hero": {
+    "h1": "Quelque chose est en panne à la maison ?",
+    "h2": "Trouvez un artisan capable de résoudre votre problème maintenant !",
+    "button": "Commencer maintenant !"
+  },
+  "about": {
+    "title": "À propos de l'application",
+    "subtitle": "Services à domicile rapides et fiables près de chez vous",
+    "paragraph1": "maalmi est une application qui vous met en relation directe avec des artisans qualifiés pour tous types de réparations domestiques, de la plomberie à l'électricité, en passant par la menuiserie et l'entretien général. Notre objectif est de simplifier votre quotidien en offrant des services fiables et rapides en un seul clic.",
+    "paragraph2": "Nous vous mettons en contact avec l'artisan disponible le plus proche, de manière simple et efficace. Nous croyons que chaque maison mérite d'être au meilleur de sa forme, sans tracas ni souci de qualité.",
+    "paragraph3": "Que vous recherchiez des services à domicile ou que vous soyez un artisan professionnel souhaitant trouver de nouveaux clients, maalmi est conçu pour vous aider."
+  },
+  "featured": {
+    "title": "Infos sur l'application",
+    "profile": {
+      "name": "Nom de l'application",
+      "start-year": "Lancé en",
+      "email": "E-mail"
+    },
+    "numbers": {
+      "workers": "Artisans satisfaits",
+      "orders": "Commandes mensuelles",
+      "trusted-workers": "Artisans de confiance",
+      "rating": "Note des utilisateurs"
+    }
+  },
+  "services": {
+    "title": "Services",
+    "service-1": {
+      "title": "Plomberie",
+      "description": "Artisans spécialisés dans la réparation de fuites, l'installation de robinets et le débouchage des canalisations.",
+      "action": "Réserver maintenant !"
+    },
+    "service-2": {
+      "title": "Électricité",
+      "description": "Réparation de pannes électriques, installation de lampes et d'interrupteurs en toute sécurité.",
+      "action": "Réserver maintenant !"
+    },
+    "service-3": {
+      "title": "Menuiserie",
+      "description": "Réparation de portes et fenêtres, montage de meubles, et conceptions personnalisées.",
+      "action": "Réserver maintenant !"
+    },
+    "service-4": {
+      "title": "Peinture",
+      "description": "Rénovation des murs, peinture professionnelle intérieure et extérieure avec divers choix de couleurs.",
+      "action": "Réserver maintenant !"
+    }
+  },
+  "features": {
+    "title": "Comment fonctionne maalmi",
+    "steps": {
+      "step-1": {
+        "title": "Étape 1",
+        "subtitle": "Choisissez le type de service dont vous avez besoin"
+      },
+      "step-2": {
+        "title": "Étape 2",
+        "subtitle": "Consultez les offres disponibles et choisissez celle qui vous convient"
+      },
+      "step-3": {
+        "title": "Étape 3",
+        "subtitle": "Recevez l’artisan à l’heure convenue"
+      }
+    }
+  },
+  "contact": {
+    "title": "Inscrivez-vous pour être parmi les premiers utilisateurs",
+    "form": {
+      "email": "Entrez votre e-mail",
+      "submit": "S'inscrire maintenant"
+    }
+  }
+}

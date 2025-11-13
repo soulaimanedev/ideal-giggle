@@ -1,0 +1,82 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "how-it-works": "How maalmi Works",
+    "contact": "Contact"
+  },
+  "hero": {
+    "h1": "Something broken at home?",
+    "h2": "Find a craftsman who can fix your problem now!",
+    "button": "Get Started!"
+  },
+  "about": {
+    "title": "About the App",
+    "subtitle": "Fast and reliable home services near you",
+    "paragraph1": "maalmi is an app that connects you directly with skilled craftsmen for all types of home repairs, from plumbing and electricity to carpentry and general maintenance. Our goal is to simplify your daily life by offering reliable and fast services with just one click.",
+    "paragraph2": "We connect you with the nearest available craftsman in a simple and effective way. We believe every home deserves to be in top shape without the hassle of long searches or worries about quality.",
+    "paragraph3": "Whether you’re looking for home services or a professional craftsman seeking new clients, maalmi is designed to help you."
+  },
+  "featured": {
+    "title": "App Info",
+    "profile": {
+      "name": "App Name",
+      "start-year": "Launched in",
+      "email": "Email"
+    },
+    "numbers": {
+      "workers": "Happy Craftsmen",
+      "orders": "Monthly Orders",
+      "trusted-workers": "Trusted Craftsmen",
+      "rating": "User Rating"
+    }
+  },
+  "services": {
+    "title": "Services",
+    "service-1": {
+      "title": "Plumbing",
+      "description": "Specialized craftsmen for fixing leaks, installing faucets, and unclogging drains.",
+      "action": "Book Now!"
+    },
+    "service-2": {
+      "title": "Electricity",
+      "description": "Fix electrical issues, install lights and switches safely and professionally.",
+      "action": "Book Now!"
+    },
+    "service-3": {
+      "title": "Carpentry",
+      "description": "Repair doors and windows, assemble furniture, and provide custom designs.",
+      "action": "Book Now!"
+    },
+    "service-4": {
+      "title": "Painting",
+      "description": "Wall renovation, professional indoor and outdoor painting with various color options.",
+      "action": "Book Now!"
+    }
+  },
+  "features": {
+    "title": "How maalmi Works",
+    "steps": {
+      "step-1": {
+        "title": "Step 1",
+        "subtitle": "Choose the type of service you need"
+      },
+      "step-2": {
+        "title": "Step 2",
+        "subtitle": "Review available offers and select the right one for you"
+      },
+      "step-3": {
+        "title": "Step 3",
+        "subtitle": "Receive the craftsman at the agreed time"
+      }
+    }
+  },
+  "contact": {
+    "title": "Subscribe to be among the first users",
+    "form": {
+      "email": "Enter your email",
+      "submit": "Subscribe Now"
+    }
+  }
+}
